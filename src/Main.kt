@@ -2,8 +2,7 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 fun main() {
 
-    val message: String = "Hello World"
-    println(message)
-
+    val courseKotlin: String = "Welcome to Kotlin With Mohamed ELWASIFY"
+    println(courseKotlin)
 
 }
